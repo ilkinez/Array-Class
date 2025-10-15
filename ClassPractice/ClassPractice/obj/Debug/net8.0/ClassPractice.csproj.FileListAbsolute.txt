@@ -1,0 +1,14 @@
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\ClassPractice\ClassPractice\bin\Debug\net8.0\ClassPractice.exe
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\ClassPractice\ClassPractice\bin\Debug\net8.0\ClassPractice.deps.json
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\ClassPractice\ClassPractice\bin\Debug\net8.0\ClassPractice.runtimeconfig.json
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\ClassPractice\ClassPractice\bin\Debug\net8.0\ClassPractice.dll
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\ClassPractice\ClassPractice\bin\Debug\net8.0\ClassPractice.pdb
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\ClassPractice\ClassPractice\obj\Debug\net8.0\ClassPractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\ClassPractice\ClassPractice\obj\Debug\net8.0\ClassPractice.AssemblyInfoInputs.cache
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\ClassPractice\ClassPractice\obj\Debug\net8.0\ClassPractice.AssemblyInfo.cs
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\ClassPractice\ClassPractice\obj\Debug\net8.0\ClassPractice.csproj.CoreCompileInputs.cache
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\ClassPractice\ClassPractice\obj\Debug\net8.0\ClassPractice.dll
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\ClassPractice\ClassPractice\obj\Debug\net8.0\refint\ClassPractice.dll
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\ClassPractice\ClassPractice\obj\Debug\net8.0\ClassPractice.pdb
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\ClassPractice\ClassPractice\obj\Debug\net8.0\ClassPractice.genruntimeconfig.cache
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\ClassPractice\ClassPractice\obj\Debug\net8.0\ref\ClassPractice.dll
